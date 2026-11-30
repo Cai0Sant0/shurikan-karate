@@ -38,14 +38,22 @@ A identidade visual segue o logo do dojo: **preto**, **branco** e o **vermelho d
 
 ```text
 shurikan-karate/
-├── index.html          # Página única com todas as seções
+├── index.html
+├── pages/
+│   ├── senseis.html                 
+│   └── skaa.html  
 ├── css/
-│   └── style.css       # Estilos e variáveis de cor
+│   ├── style.css     
+│   ├── senseis_style.css            
+│   └── skaa_style.css         
 ├── js/
 │   ├── config.js       # WhatsApp, Instagram e endereço
+|   ├── skaa_script.js  
 │   └── main.js         # Menu, animações e formulário de contato
 └── assets/
+    ├── fonts
     └── img/
+        ├── logo_Skaa.jpeg
         └── logo.png
 ```
 
