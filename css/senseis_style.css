@@ -80,7 +80,7 @@ h2 {
 }
 
 .photo__sun {
-  width: 64%;
+  width: 84%;
   aspect-ratio: 1;
   border-radius: 50%;
   display: flex;
@@ -92,6 +92,10 @@ h2 {
     var(--red) 46%,
     var(--red-dark)
   );
+}
+
+.imgs_senseis {
+  height: 12em;
 }
 
 .photo__sun > span {
@@ -339,6 +343,11 @@ h2 {
   .aliance .btn {
     width: 100%;
   }
+
+  .imgs_senseis {
+  height: 7em;
+}
+
 }
 
 @media (max-width: 560px) {
