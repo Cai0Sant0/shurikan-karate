@@ -356,10 +356,15 @@ h2 {
 }
 
 @media (max-width: 560px) {
+
+  .quote {
+    padding: 7px;
+  }
+
   .membro {
     display: grid;
     grid-template-columns: 110px 1fr;
-    gap: 1rem;
+    gap: 0rem;
     padding: 1rem;
   }
 
@@ -368,7 +373,7 @@ h2 {
   }
 
   .photo_pequeno {
-    width: 110px;
+    width: 80px;
   }
 
   .quote_membro {
@@ -384,5 +389,10 @@ h2 {
   .cta_kanji {
     right: -10px;
     font-size: 7rem;
+  }
+
+  .imgs_senseis {
+    height: 6em;
+    width: 5em;
   }
 }
