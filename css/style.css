@@ -104,7 +104,7 @@ dd {
 
 .muted {
   color: var(--muted);
-  max-width: 52ch;
+  max-width: 63ch;
 }
 .lead {
   font-size: 1.15rem;
